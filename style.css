@@ -1,0 +1,30 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+h1 {
+    background-color: aqua;
+    border: 2px solid black;
+}
+
+
+.Container {
+    gap: 10px;
+}
+
+button {
+    background-color: aqua;
+    color: black;
+    padding: 20px 30px;
+    border: 2px solid black;
+    border-radius: 30px;
+    font-size: 15px;
+}
+
+button:hover {
+    color: white;
+    background-color: black;
+}
